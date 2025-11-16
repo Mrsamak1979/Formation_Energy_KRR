@@ -1,0 +1,29 @@
+# Virtual Environments
+# ห้าม Push โฟลเดอร์ venv/ ที่เก็บ library ทั้งหมด
+venv/
+.venv/
+
+# Python cache
+# ไฟล์ขยะที่ Python สร้างขึ้นอัตโนมัติ
+__pycache__/
+*.pyc
+*.pyo
+
+# OS files
+# ไฟล์ขยะของ macOS
+.DS_Store
+
+# Jupyter Notebook checkpoints
+# ไฟล์เซฟอัตโนมัติของ Jupyter
+.ipynb_checkpoints/
+
+# Data Files (ไม่บังคับ แต่แนะนำ)
+# ถ้าไฟล์ข้อมูลของคุณใหญ่มาก หรือไม่ควรอัปโหลด
+# ให้เอาเครื่องหมาย # ออกจากบรรทัดด้านล่าง
+# data/
+
+# Results Files (ไม่บังคับ แต่แนะนำ)
+# ไม่ควร Push ผลลัพธ์หรือรูปภาพที่สร้างจากโค้ด
+figures/
+results/
+
